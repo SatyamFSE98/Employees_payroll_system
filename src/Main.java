@@ -96,6 +96,7 @@ public class Main {
         PayrollSystem payrollSystem = new PayrollSystem();
         payrollSystem.addEmployee(emp1);
         payrollSystem.addEmployee(emp2);
+        System.out.println("comments added");
 
         payrollSystem.displayEmployees();
         System.out.println("removing employees:");
